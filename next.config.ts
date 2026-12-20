@@ -1,6 +1,5 @@
 import type { NextConfig } from "next";
 import { withPayload } from '@payloadcms/next/withPayload'
-import { withPuckCSS } from '@delmaredigital/payload-puck/next'
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -24,6 +23,4 @@ const nextConfig: NextConfig = {
   typescript:{ignoreBuildErrors: true}
 };
 
-export default withPuckCSS({
-  cssInput: 'src/app/(frontend)/globals.css',
-})(withPayload(nextConfig, { devBundleServerPackages: false }))
+export default withPayload(nextConfig, { devBundleServerPackages: false })

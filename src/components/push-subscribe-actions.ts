@@ -2,7 +2,7 @@
 
 import { z } from "zod";
 import { authActionClient, optionalAuthActionClient } from "@/lib/safe-action";
-import webpush from 'web-push'
+import * as webpush from 'web-push'
 import { NotificationSubscription } from "@/payload-types";
 import { BasePayload, PaginatedDocs } from "payload";
 import { NotificationTopics } from "@/lib/types";
